@@ -6,7 +6,7 @@
 /* 2 Textur */
 .textur{background:#e4d9c8}
 .textur-img{position:absolute;inset:0;will-change:transform}
-.textur-img img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.textur-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .textur:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(231,221,205,.96) 0,rgba(231,221,205,.78) 34%,rgba(231,221,205,0) 66%)}
 .textur-title{position:absolute;z-index:2;left:8%;top:50%;transform:translateY(-50%);font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(46px,6.4vw,138px);line-height:1.05}
 /* 3 Kollektionen */
@@ -52,7 +52,7 @@
 .studio-line{margin-top:clamp(16px,2.6vh,26px);font-size:clamp(14px,1.2vw,22px);color:#4a4038;letter-spacing:.04em}
 /* 8 Kontakt */
 .kontakt2{background:#4b433c;display:flex;align-items:center;justify-content:flex-start;padding-left:9%}
-.kontakt2:before{content:'';position:absolute;inset:0;background:url(img/makro-putz.jpg) center/cover;opacity:.35;mix-blend-mode:soft-light}
+.kontakt2:before{content:'';position:absolute;inset:0;background:url(img/kontakt-4k.jpg) center/cover;opacity:.35;mix-blend-mode:soft-light}
 .k2-card{position:relative;width:min(900px,84vw);color:#f1e9dc}
 .k2-card .k-rule-wide{width:100%;margin:clamp(20px,3.6vh,34px) 0 16px;opacity:.35}
 .k-services{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:clamp(10px,.85vw,13px);letter-spacing:.2em;text-transform:uppercase;font-weight:400}
@@ -78,7 +78,7 @@
   .studio-img{left:24px;right:24px;width:auto;top:12%;bottom:auto;height:36%}
   .studio-copy{left:24px;right:24px;top:54%;width:auto}
   .studio-title{font-size:11.5vw}
-  .kontakt2{padding-left:24px}.k2-card .k-name{font-size:6.2vw}.k2-card .k-firm{font-size:3vw}
+  .kontakt2{padding-left:24px}.kontakt2:before{background-image:url(img/kontakt-4k-1920.jpg)}.k2-card .k-name{font-size:6.2vw}.k2-card .k-firm{font-size:3vw}
 }
 
 .oberfl{background:#f7f3ec;display:flex;flex-direction:column;justify-content:center;padding:0 8%}
