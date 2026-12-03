@@ -1,0 +1,13 @@
+# Hochgeladene Bilder: nie als Skript ausführen
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8 .phar
+RemoveType .php .phtml .phar
+<FilesMatch "\.(php|phtml|php\d|phar|cgi|pl|py|sh)$">
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order deny,allow
+Deny from all
+</IfModule>
+</FilesMatch>
+Options -Indexes -ExecCGI

@@ -1,0 +1,92 @@
+.home{background:#f4efe7}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.kick{font-size:clamp(11px,.95vw,15px);letter-spacing:.28em;font-weight:400;color:#7a6f63}
+.more{display:inline-block;margin-top:clamp(20px,4vh,36px);font-size:clamp(11px,.9vw,14px);letter-spacing:.24em;text-transform:uppercase;font-weight:400;border-bottom:1px solid currentColor;padding-bottom:6px}
+.proj-note{font-size:11px;letter-spacing:.18em;color:#8a7f72;margin-top:18px}
+/* 2 Textur */
+.textur{background:#e4d9c8}
+.textur-img{position:absolute;inset:0;will-change:transform}
+.textur-img img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.textur:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(231,221,205,.96) 0,rgba(231,221,205,.78) 34%,rgba(231,221,205,0) 66%)}
+.textur-title{position:absolute;z-index:2;left:8%;top:50%;transform:translateY(-50%);font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(46px,6.4vw,138px);line-height:1.05}
+/* 3 Kollektionen */
+.kollektion{background:#f7f3ec;display:grid;grid-template-columns:50% 1fr;gap:7%;padding:clamp(90px,14vh,130px) 8% clamp(50px,10vh,90px) 6%}
+.koll-raum{position:relative;overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
+.koll-raum img{width:100%;height:100%;object-fit:cover}
+.koll-copy{align-self:center}
+.koll-list{list-style:none;display:flex;flex-direction:column;gap:clamp(22px,4vh,40px);margin-top:clamp(22px,4vh,40px);max-width:420px}
+.koll-name{font-family:'Jost';font-weight:400;font-size:clamp(16px,1.35vw,24px);letter-spacing:.22em;text-transform:uppercase;color:#2b2925}
+.koll-claim{margin-top:8px;font-size:clamp(14px,1.15vw,20px);letter-spacing:.06em;color:#5a5148}
+/* 4 Technik */
+.technik2{background:#f7f3ec}
+.tech2-copy{position:absolute;left:6%;top:15%;width:40%}
+.tech2-title{font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(46px,6.2vw,130px);line-height:1.04}
+.tech2-tone{margin-top:clamp(14px,2.2vh,22px);font-size:clamp(13px,1.05vw,18px);letter-spacing:.2em;text-transform:uppercase;color:#5a5148}
+.tech2-list{margin-top:clamp(22px,4vh,40px);max-width:420px}
+.tex-tile{position:absolute;left:6%;bottom:9%;width:38%;height:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
+.tex-tile img{width:100%;height:100%;object-fit:cover}
+.layers{position:absolute;right:7%;top:50%;width:min(40vw,640px);aspect-ratio:1.4;transform:translateY(-52%);perspective:1400px}
+.layers i{position:absolute;left:0;right:0;top:0;height:62%;background:url(img/makro-volcanic-onyx.jpg) center/cover;border:1px solid rgba(60,50,40,.25);box-shadow:0 18px 30px -18px rgba(0,0,0,.45);transform:translateY(calc(var(--k)*var(--gap,22%))) rotateX(58deg) rotateZ(-28deg) scale(.7);transform-origin:50% 50%;will-change:transform;filter:brightness(calc(1 - var(--k)*.05))}
+.layers i:nth-child(1){background-blend-mode:normal}
+.layers i:nth-child(2){filter:brightness(.94)}.layers i:nth-child(3){filter:brightness(.88)}.layers i:nth-child(4){filter:brightness(.82)}
+/* 5 Projekt */
+.projekt{background:#f4efe7}
+.proj-copy{position:absolute;left:6%;top:30%;width:28%}
+.proj-title{font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(44px,5.6vw,120px);line-height:1.04;margin-top:14px}
+.proj-line{margin-top:clamp(18px,3vh,30px);font-size:clamp(14px,1.2vw,22px);letter-spacing:.06em;color:#4a4038}
+.proj-img{position:absolute;right:4%;top:18%;bottom:12%;width:62%;overflow:hidden;will-change:clip-path}
+.proj-img img{width:100%;height:100%;object-fit:cover;will-change:transform}
+/* 6 Vorher/Nachher */
+.vn{background:#f4efe7;display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,22px);padding:clamp(90px,17vh,150px) 6% clamp(90px,15vh,130px)}
+.vn figure{position:relative;overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
+.vn img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.vn figcaption{position:absolute;left:18px;top:16px;color:#f4efe7;font-size:11px;letter-spacing:.26em;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.vn-link{position:absolute;left:8%;bottom:clamp(22px,4vh,40px);margin:0}
+.vn-note{position:absolute;right:8%;bottom:clamp(22px,4vh,40px);margin:0}
+/* 7 Studio */
+.studio{background:#f4efe7}
+.studio-img{position:absolute;left:5%;top:16%;bottom:12%;width:44%;overflow:hidden}
+.studio-img img{width:100%;height:100%;object-fit:cover}
+.studio-copy{position:absolute;left:56%;top:26%;width:38%}
+.studio-title{font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(42px,5vw,106px);line-height:1.06;margin-top:14px}
+.studio-line{margin-top:clamp(16px,2.6vh,26px);font-size:clamp(14px,1.2vw,22px);color:#4a4038;letter-spacing:.04em}
+/* 8 Kontakt */
+.kontakt2{background:#4b433c;display:flex;align-items:center;justify-content:flex-start;padding-left:9%}
+.kontakt2:before{content:'';position:absolute;inset:0;background:url(img/makro-putz.jpg) center/cover;opacity:.35;mix-blend-mode:soft-light}
+.k2-card{position:relative;width:min(900px,84vw);color:#f1e9dc}
+.k2-card .k-rule-wide{width:100%;margin:clamp(20px,3.6vh,34px) 0 16px;opacity:.35}
+.k-services{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:clamp(10px,.85vw,13px);letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.k2-btn{display:inline-block;margin-top:clamp(20px,3.6vh,34px);border:1px solid #e6d9c0;color:#f1e9dc;padding:14px 26px;font-size:12px;letter-spacing:.24em;font-weight:400;transition:background .2s,color .2s,transform .16s var(--ease)}
+.k2-btn:active{transform:scale(.97)}
+@media (hover:hover){.k2-btn:hover{background:#f1e9dc;color:#3b342e}}
+.k2-card .k-name{font-family:'Jost';font-weight:400;font-size:clamp(24px,3.1vw,58px);letter-spacing:.3em}.k2-card .k-firm{font-size:clamp(11px,1.15vw,21px);letter-spacing:.34em}
+@media (max-width:760px){
+  .textur-title{left:24px;font-size:15vw;top:auto;bottom:16vh;transform:none}
+  .textur:after{background:linear-gradient(0deg,rgba(231,221,205,.95) 0,rgba(231,221,205,.7) 45%,rgba(231,221,205,0) 80%)}
+  .kollektion{grid-template-columns:1fr;grid-template-rows:38% 1fr;padding:84px 24px 28px;gap:18px}
+  .koll-raum img{object-position:50% 70%}
+  .koll-list{margin-top:16px;gap:18px}
+  .tech2-copy{left:24px;right:24px;top:15%;width:auto}
+  .tech2-title{font-size:13vw}
+  .tex-tile{left:24px;bottom:5%;width:36%}
+  .layers{right:-6%;width:78vw;top:auto;bottom:6%;transform:none}
+  .proj-copy{left:24px;top:14%;width:auto;right:24px}
+  .proj-title{font-size:13vw}
+  .proj-img{left:24px;right:24px;width:auto;top:auto;height:46%;bottom:6%}
+  .vn{padding:80px 20px 70px;gap:8px}
+  .vn-note{left:20px;right:auto;bottom:16px}.vn-link{left:20px;bottom:44px}
+  .studio-img{left:24px;right:24px;width:auto;top:12%;bottom:auto;height:36%}
+  .studio-copy{left:24px;right:24px;top:54%;width:auto}
+  .studio-title{font-size:11.5vw}
+  .kontakt2{padding-left:24px}.k2-card .k-name{font-size:6.2vw}.k2-card .k-firm{font-size:3vw}
+}
+
+.oberfl{background:#f7f3ec;display:flex;flex-direction:column;justify-content:center;padding:0 8%}
+.ob-title{font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(44px,6vw,120px);margin-bottom:clamp(24px,5vh,50px)}
+.ob-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.2vw,18px)}
+.ob-grid li{position:relative;aspect-ratio:3/4;background:var(--t);overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
+.ob-grid li:before{content:'';position:absolute;inset:0;background:var(--i) center/cover;mix-blend-mode:multiply;opacity:.85}
+.ob-grid span{position:absolute;left:12px;bottom:12px;color:#fff;font-size:clamp(11px,.9vw,14px);letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.45);z-index:2}
+@media (max-width:760px){.ob-grid{grid-template-columns:repeat(2,1fr)}}
+.k2-card .k-rule{background:#e6d9c0}.k2-card .k-rule-wide{background:#e6d9c0}.k2-card svg{stroke:currentColor}
+.kontakt2 .foot,.kontakt2 .foot a,.kontakt2 .foot span{color:#e6d9c0;opacity:1}

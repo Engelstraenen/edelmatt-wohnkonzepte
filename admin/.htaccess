@@ -1,0 +1,17 @@
+# Editor-Ordner: eigene Sicherheitsregeln (überschreiben die der Website, damit die Vorschau im Rahmen angezeigt wird)
+DirectoryIndex index.php
+Options -Indexes
+<IfModule mod_headers.c>
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; frame-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+<FilesMatch "^(core|html|store|media)\.php$">
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order deny,allow
+Deny from all
+</IfModule>
+</FilesMatch>

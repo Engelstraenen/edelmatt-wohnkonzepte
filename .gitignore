@@ -1,0 +1,15 @@
+# Zugangsdaten und laufende Sitzungen — nie ins Repo
+*ZUGANG*.txt
+*-ZUGANG.txt
+data/pex/users.json.php
+data/pex/login-guard.json.php
+data/pex/audit.log.php
+data/pex/draft.json.php
+data/pex/sessions/
+data/pex/versions/*
+!data/pex/versions/.gitkeep
+media/pex/*
+!media/pex/.htaccess
+!media/pex/index.html
+.DS_Store
+*.log

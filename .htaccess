@@ -1,0 +1,8 @@
+
+
+# pex-backend BEGIN
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule (^|/)data/pex(/|$) - [F,L]
+</IfModule>
+# pex-backend END
